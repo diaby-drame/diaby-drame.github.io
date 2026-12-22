@@ -1,16 +1,12 @@
 {
   "files": {
     "main.css": "/static/css/main.28d75dfe.chunk.css",
-    "main.js": "/static/js/main.8fd68219.chunk.js",
-    "main.js.map": "/static/js/main.8fd68219.chunk.js.map",
+    "main.js": "/static/js/main.88edb227.chunk.js",
     "runtime-main.js": "/static/js/runtime-main.2781e2dc.js",
-    "runtime-main.js.map": "/static/js/runtime-main.2781e2dc.js.map",
     "static/js/2.c7fbc4e2.chunk.js": "/static/js/2.c7fbc4e2.chunk.js",
-    "static/js/2.c7fbc4e2.chunk.js.map": "/static/js/2.c7fbc4e2.chunk.js.map",
     "index.html": "/index.html",
     "precache-manifest.fb8d3afee4006fd8fd45a6fb46494cf7.js": "/precache-manifest.fb8d3afee4006fd8fd45a6fb46494cf7.js",
     "service-worker.js": "/service-worker.js",
-    "static/css/main.28d75dfe.chunk.css.map": "/static/css/main.28d75dfe.chunk.css.map",
     "static/media/index.css": "/static/media/Montserrat-Regular.ee653992.ttf",
     "static/media/Moi.png": "/static/media/Moi.dba9f9b9.png",
     "static/media/address_image.svg": "/static/media/address_image.16559172.svg",
@@ -50,6 +46,6 @@
     "static/js/runtime-main.2781e2dc.js",
     "static/js/2.c7fbc4e2.chunk.js",
     "static/css/main.28d75dfe.chunk.css",
-    "static/js/main.8fd68219.chunk.js"
+    "static/js/main.88edb227.chunk.js"
   ]
 }
